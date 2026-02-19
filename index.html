@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Telegram Webhook Manager | Premium UI</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;600&display=swap" rel="stylesheet">
+</head>
+<body>
+    <div class="background-elements">
+        <div class="circle circle-1"></div>
+        <div class="circle circle-2"></div>
+        <div class="circle circle-3"></div>
+    </div>
+
+    <main class="container">
+        <div class="glass-card">
+            <header>
+                <div class="logo">
+                    <svg viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+                        <path d="M22 2L11 13" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+                        <path d="M22 2L15 22L11 13L2 9L22 2Z" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+                    </svg>
+                </div>
+                <h1>Webhook Configurator</h1>
+                <p>Set up your Telegram Bot Webhook instantly</p>
+            </header>
+
+            <form id="webhookForm">
+                <div class="input-group">
+                    <label for="botToken">Bot Token</label>
+                    <input type="password" id="botToken" placeholder="8364397163:AAG2..." required>
+                    <small>Get this from @BotFather</small>
+                </div>
+
+                <div class="input-group">
+                    <label for="webhookUrl">Webhook URL</label>
+                    <input type="url" id="webhookUrl" placeholder="https://your-app.com/api/webhook" required>
+                    <small>Must be an HTTPS endpoint</small>
+                </div>
+
+                <button type="submit" id="submitBtn">
+                    <span class="btn-text">Configure Webhook</span>
+                    <span class="loader hidden"></span>
+                </button>
+            </form>
+
+            <div id="statusMessage" class="status-message hidden">
+                <div class="status-icon"></div>
+                <div class="status-content">
+                    <h3 class="status-title"></h3>
+                    <p class="status-text"></p>
+                </div>
+            </div>
+            
+            <footer>
+                <p>&copy; 2026 Telegram Webhook Manager</p>
+            </footer>
+        </div>
+    </main>
+
+    <script src="script.js"></script>
+</body>
+</html>
